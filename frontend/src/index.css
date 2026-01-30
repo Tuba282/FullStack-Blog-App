@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-sand-light text-brown-dark font-body;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-sand-dark text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 hover:bg-opacity-90 hover:shadow-lg;
+  }
+
+  .btn-secondary {
+    @apply bg-sand-medium text-brown-dark px-6 py-3 rounded-lg font-medium transition-all duration-300 hover:bg-opacity-80;
+  }
+
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-sand-medium/30 overflow-hidden transition-all duration-300 hover:shadow-xl;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 border border-sand-medium rounded-lg focus:outline-none focus:ring-2 focus:ring-sand-dark bg-white;
+  }
+}
